@@ -18,6 +18,12 @@
         "regex": "Service Contract Inventory (FAR 4.17)|Employment Eligibility Verification (52.222-54)|None of the Above"
     },
     {
+        "description": "Contracting Business Size Determination",
+        "name": "CO_BUS_SIZE_DETERMINATION",
+        "quotes": true,
+        "regex": "S|O"
+    },
+    {
         "description": "Agency Code",
         "name": "AGENCY_CODE",
         "quotes": true,
